@@ -36,7 +36,7 @@ The following **optional** features are implemented:
 
 ## Video Walkthrough
 
-[YouTube Walkthrough]](https://youtube.com/shorts/odJOnFD9V3k)
+[YouTube Walkthrough](https://youtube.com/shorts/odJOnFD9V3k)
 
 ## License
 
